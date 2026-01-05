@@ -38,4 +38,3 @@ The system follows a multi-stage processing pipeline for every video frame:
 
 
 ---
-*Created by [Your Name] - 3rd Year Computer Science Student, Reichman University.*
